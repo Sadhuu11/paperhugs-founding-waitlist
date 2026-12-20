@@ -1,0 +1,9 @@
+{
+  "name": "storynest-waitlist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StoryNest founding-member waitlist landing page",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}
